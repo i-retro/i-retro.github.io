@@ -980,6 +980,24 @@ MD5sum: 2a10d42bd20ac0298ce37f55c8845a4a
 SHA1: d1c45e497c789886dac1979f5d53bc33cc51024d
 SHA256: 16b917ca15c39f8cf8f94842c713bb5b0857d38d4aef09827eb61e9e02ec113f
 
+Package: vn.iossp.ytlegacybg
+Name: YTLegacyBG
+Version: 1.3
+Architecture: iphoneos-arm
+Description: Background playing for YouTube app on iOS 5 - 10.
+Maintainer: iOSSupportVN <iossp@hotmail.com>
+Author: iOSSupportVN <iossp@hotmail.com>
+Section: Tweak
+Depends: vn.iossp.iconrepo mobilesubstrate | libhooker | substitute
+Architecture: iphoneos-arm
+Version: 1.3
+Icon: file:///Library/IconRepos/Tweak.png
+Filename: ./debs/vn.iossp.ytlegacybg_1.3_iphoneos-arm.deb
+Size: 22972
+MD5sum: af2b1cf570016f47288113247650a05a
+SHA1: b5bd744a8595686051fd7f15c7dce8c5e845f56f
+SHA256: 98b5ec2f5a94a3f20923e893e919a4166139b897b03d1d637d2f4d45bc899d5f
+
 Package: vn.iossp.screensaverip4s
 Name: ScreenSaver iP4s
 Version: 1.0
@@ -1184,40 +1202,3 @@ Size: 17904
 MD5sum: a559ee75bd062d2ae98af176f0ff3d70
 SHA1: ea6df00a1b1a898011ab7c7192a3253c235acc5c
 SHA256: d2a4a92af14d4d0a32bf1003dfd80c180ef33b173df1472c485e151759910f86
-
-Package: vn.iossp.icleanerpro32
-Version: 7.6.1
-Section: Application
-Maintainer: iOSSupportVN <iossp@hotmail.com>
-Pre-Depends: apt, findutils, shell-cmds
-Depends: firmware (>= 4.0), vn.iossp.iconrepo, xz
-Conflicts: org.altervista.exilecom.icleaner, com.exile90.icleanerpro, vn.gsm.icleanerprobeta
-Replaces: org.altervista.exilecom.icleaner, com.exile90.icleanerpro, vn.gsm.icleanerprobeta
-Architecture: iphoneos-arm
-Description: The first real iOS system cleaner & optimizer
-Name: iCleaner Pro 32bits
-Author: Exile.90
-Icon: file:///Library/IconRepos/Application.png
-Filename: ./debs/vn.iossp.icleanerpro32_7.6.1_iphoneos-arm.deb
-Size: 5135016
-MD5sum: c1343aba7ba2199aa4b443ddaca97536
-SHA1: d1b1229e92cfa0724f5dbd3874252882479eb985
-SHA256: c4710fcccc7db6e9c473aac8a34201310db496542a32a8eb08003fa5768673dd
-
-Package: vn.iossp.icleanerpro64
-Name: iCleaner Pro 64bits
-Version: 7.9.1
-Depends: firmware (>= 4.0), findutils, apt | apt7, vn.iossp.iconrepo, xz
-Conflicts: org.altervista.exilecom.icleaner
-Replaces: org.altervista.exilecom.icleaner
-Architecture: iphoneos-arm
-Author: Ivano Bilenchi <repo@hackyouriphone.org>
-Section: Application
-Description: The first real iOS system cleaner & optimizer
-Maintainer: iOSSupportVN <iossp@hotmail.com>
-Icon: file:///Library/IconRepos/Application.png
-Filename: ./debs/vn.iossp.icleanerpro64_7.9.1_iphoneos-arm.deb
-Size: 6810866
-MD5sum: 90d1118906b22b32778810af9824dacd
-SHA1: 150161834989f92d8030341381d2f37af499e951
-SHA256: 385990592e9e59c6d02c12cc013f000732e20237bb54786ae9ddc114c7fc4c15
